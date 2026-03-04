@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Museum</title>
+    <style>
+        /* GLOBAL STYLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {}
+
+        /* HEADER */
+        .header {
+            display: flex;
+            padding: 20px;
+            align-items: center;
+            justify-content: space-between;
+            background-color: rgb(255, 89, 0);
+
+        }
+
+        .header-title {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+        }
+
+
+        .header-credit {
+            font-family: 'Courier New', Courier, monospace;
+            font-style: bold;
+            font-size: 20px;
+        }
+
+        /* LINKS */
+        .border{
+            display: grid;
+            padding: 100px;
+            gap: 40px;
+            max-width: 900px;
+		    margin: 0 auto;
+           background-color: rgba(254, 182, 0, 0.938);
+        }
+        .links {
+            background-color: rgba(251, 44, 7, 0.936);
+            color: white;
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            font-family: sans-serif;
+        }
+
+        .links-card {
+            padding: 10px;
+            margin-left: auto;
+            margin-right: auto;
+            color:black;
+            
+        }
+        
+
+        .links-card h2 {
+            padding: 20px;
+            background-color: rgb(241, 174, 5);
+            margin-left: auto;
+		margin-right: auto;
+        }
+
+        .links-card p {
+            padding: 20px;
+            background-color: rgb(241, 174, 5);
+            margin-left: auto;
+		margin-right: auto;
+        }
+
+        .links-card:hover {
+
+        }
+
+        .links-card:active {}
+
+        .background{
+            background-color: rgb(230, 67, 2);
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                z-index: -1;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1 class="header-title">Gaming Website Virtual Museum</h1>
+        <p class="header-credit">Carl Liu</p>
+    </div>
+    <div class="border">
+        <div class="links">
+            <a href="https://store.steampowered.com/" class="links-card" target="_blank">
+                <h2>Steam</h2>
+                <p>Biggest gaming website in the world</p>
+            </a>
+
+            <a href="https://www.xbox.com/en-us/xbox-game-pass?ef_id=_k_615063de18d21627ca930a768bcd4f84_k_&OCID=AIDcmmiixzwwab_SEM__k_615063de18d21627ca930a768bcd4f84_k_&msclkid=615063de18d21627ca930a768bcd4f84" class="links-card" target="_blank">
+                <h2>Xbox Game Pass</h2>
+                <p>well known gaming subscription service</p>
+            </a>
+
+            <a href="https://www.sonyentertainmentnetwork.com/" class="links-card" target="_blank">
+                <h2>Sony Entertainment Network</h2>
+                <p>Online gaming service for PlayStation consoles</p>
+            </a>
+
+            <a href="https://itch.io/" class="links-card" target="_blank">
+                <h2>Itch.io</h2>
+                <p>Independent game development and distribution platform</p>
+            </a>
+
+        
+        </div>
+    </div>
+    <div class="background"></div>
+
+</body>
+
+</html>
